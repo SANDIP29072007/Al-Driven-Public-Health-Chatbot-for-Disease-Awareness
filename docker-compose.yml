@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: nirogi_bharat_backend
+    ports:
+      - "8089:8089"
+    volumes:
+      - ./backend/app/core/embeddings_cache.json:/app/app/core/embeddings_cache.json
+      - ./backend/knowledge_base:/app/knowledge_base
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8089
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_BASE_URL=${GEMINI_BASE_URL:-http://localhost:8086}
+    restart: always
+
+  # Future scaling services (e.g. database or front-end proxy) can be integrated here

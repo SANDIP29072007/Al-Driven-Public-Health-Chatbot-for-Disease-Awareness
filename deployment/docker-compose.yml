@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile.backend
+    container_name: swasthya_mitra_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+    volumes:
+      - ../backend/knowledge_base:/app/knowledge_base
+    restart: always
+
+  frontend:
+    image: nginx:alpine
+    container_name: swasthya_mitra_frontend
+    ports:
+      - "80:80"
+    volumes:
+      - ../frontend/build/web:/usr/share/nginx/html
+    depends_on:
+      - backend
+    restart: always

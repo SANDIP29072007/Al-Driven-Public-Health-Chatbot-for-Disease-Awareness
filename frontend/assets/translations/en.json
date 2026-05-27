@@ -1,0 +1,45 @@
+{
+  "app_title": "Nirogi Bharat",
+  "home_tab": "Home",
+  "chat_tab": "AI Chatbot",
+  "vaccine_tab": "Vaccine Planner",
+  "outbreak_tab": "Outbreak Alerts",
+  "triage_tab": "Symptom Checker",
+  
+  "welcome_title": "Nirogi Bharat",
+  "welcome_subtitle": "Your AI Public Health Companion",
+  "active_alerts_header": "Regional Active Alerts",
+  "quick_shortcuts": "Quick Health Services",
+  
+  "disclaimer_title": "⚠️ Public Health Disclaimer",
+  "disclaimer_body": "Nirogi Bharat is an AI-driven educational platform designed to raise disease awareness. It is NOT a substitute for professional medical advice, clinical diagnosis, or emergency triage. Please consult a licensed doctor for any medical concerns.",
+  "disclaimer_btn": "I Understand",
+  
+  "chat_placeholder": "Ask Nirogi Bharat a health question...",
+  "chat_send": "Send",
+  "quick_ask_title": "Tap to Ask Nirogi Bharat:",
+  
+  "symptom_checker_title": "Smart Triage Wizard",
+  "symptom_checker_subtitle": "Assess symptoms & get immediate triaging advice",
+  "symptom_prompt": "Select symptoms you are currently experiencing:",
+  "symptom_severity_prompt": "Adjust symptom severity (1 - Mild, 5 - Critical):",
+  "symptom_duration_prompt": "Duration of symptoms (Days):",
+  "symptom_submit": "Analyze Symptoms",
+  "triage_result_title": "Clinical Risk Appraisal",
+  "triage_risk": "Appraised Risk Level: ",
+  "triage_assessment": "Clinical Assessment:",
+  "triage_advice": "Actionable Guidelines:",
+  
+  "vaccine_scheduler_title": "Smart Vaccine Planner",
+  "vaccine_scheduler_subtitle": "National Immunization Schedule Tracker",
+  "vaccine_dob_prompt": "Enter Child's Date of Birth:",
+  "vaccine_btn_generate": "Generate Calendar",
+  "vaccine_timeline_header": "Your Child's Immunization Timeline",
+  "vaccine_prevents": "Prevents:",
+  "vaccine_dosage": "Dose & Route:",
+  
+  "outbreak_tracker_title": "Active Outbreak Tracker",
+  "outbreak_tracker_subtitle": "Real-time epidemic alerts & precaution guidelines",
+  "outbreak_risk": "Risk:",
+  "outbreak_precautions": "Mandatory Public Precautions:"
+}
